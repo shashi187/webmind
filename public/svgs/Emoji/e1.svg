@@ -1,0 +1,27 @@
+<svg width="176" height="174" viewBox="0 0 176 174" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_d_1_2596)">
+<rect x="16" y="8" width="144" height="142" rx="71" fill="url(#paint0_linear_1_2596)" shape-rendering="crispEdges"/>
+<rect x="48" y="43" width="24" height="24" rx="12" fill="white"/>
+<rect x="54" y="49" width="12" height="12" rx="6" fill="black"/>
+<rect x="104" y="43" width="24" height="24" rx="12" fill="white"/>
+<rect x="110" y="49" width="12" height="12" rx="6" fill="black"/>
+<path d="M63 80H113V90C113 103.807 101.807 115 88 115C74.1929 115 63 103.807 63 90V80Z" fill="black"/>
+<rect x="73" y="95" width="30" height="20" rx="10" fill="#4ADE80"/>
+</g>
+<defs>
+<filter id="filter0_d_1_2596" x="0" y="0" width="176" height="174" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="8"/>
+<feGaussianBlur stdDeviation="8"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_2596"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_2596" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_1_2596" x1="16.5" y1="7.5" x2="159.5" y2="150.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#7B68EE"/>
+<stop offset="1" stop-color="#6A5ACD"/>
+</linearGradient>
+</defs>
+</svg>
